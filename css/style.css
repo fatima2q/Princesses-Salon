@@ -1,0 +1,122 @@
+/* ===== المتغيرات: الألوان والخطوط في مكان واحد ===== */
+:root {
+  --indigo: #2F2A6E;
+  --pink: #C2255C;
+  --pink-soft: #F9D5E1;
+  --offwhite: #FBF7F3;
+  --white: #ffffff;
+  --error: #9B1C1C;
+  --radius: 20px;
+}
+
+/* ===== إعدادات عامة ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  background: var(--offwhite);
+  color: var(--indigo);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+img { max-width: 100%; height: auto; display: block; }   /* صور مرنة */
+a { color: var(--pink); }
+a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid var(--pink); outline-offset: 2px; }
+
+.container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+.hidden { display: none; }                               /* صنف للإخفاء تستخدمه جافاسكربت */
+
+/* ===== الهيدر والتنقل ===== */
+.site-header { background: var(--white); border-bottom: 4px solid var(--pink-soft); }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: .75rem; padding-bottom: .75rem; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--indigo); font-weight: 700; font-size: 1.25rem; }
+.brand img { width: 48px; height: 48px; }
+
+.nav-toggle { background: var(--pink); color: var(--white); border: 0; border-radius: var(--radius); padding: .5rem 1.2rem; font: inherit; font-weight: 700; cursor: pointer; }
+
+.main-nav { width: 100%; display: none; }                /* مخفية في الجوال */
+.main-nav.open { display: block; }                       /* تظهر عند الضغط على الزر */
+.main-nav ul { list-style: none; display: flex; flex-direction: column; gap: .25rem; padding-top: .75rem; }
+.main-nav a { display: block; padding: .6rem 1.2rem; color: var(--indigo); text-decoration: none; border-radius: var(--radius); }
+.main-nav a:hover { background: var(--pink-soft); }
+.main-nav a[aria-current="page"] { background: var(--indigo); color: var(--white); font-weight: 700; }
+
+/* ===== Hero ===== */
+.hero { background: var(--pink-soft); padding: 2rem 0; }
+.hero-inner { display: flex; flex-direction: column; gap: 1.5rem; align-items: center; }
+.hero h1 { font-size: 2rem; line-height: 1.4; margin-bottom: .75rem; }
+.hero p { margin-bottom: 1.25rem; }
+.hero img { border-radius: var(--radius); }
+
+.btn { display: inline-block; background: var(--pink); color: var(--white); padding: .7rem 1.8rem; border: 0; border-radius: 999px; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--indigo); }
+
+/* ===== الأقسام ===== */
+.section { padding: 2.5rem 0; }
+.section h2 { font-size: 1.6rem; margin-bottom: 1rem; }
+.section-intro { max-width: 60ch; margin-bottom: 1.5rem; }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 1rem; list-style: none; }
+.card { background: var(--white); padding: 1.25rem; border-radius: var(--radius); border: 2px solid var(--pink-soft); }
+.card h3 { margin-bottom: .4rem; color: var(--pink); }
+
+/* ===== صفحة About ===== */
+.about-grid { display: flex; flex-direction: column; gap: 1.5rem; }
+.about-grid img { border-radius: var(--radius); }
+.facts { list-style: disc; padding-right: 1.5rem; margin: 1rem 0; }
+
+.table-wrap { overflow-x: auto; }                        /* الجدول يتحرك أفقياً في الجوال */
+table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: var(--radius); }
+caption { text-align: right; font-weight: 700; padding: .5rem 0; }
+th, td { padding: .7rem 1rem; text-align: right; border-bottom: 1px solid var(--pink-soft); }
+th { background: var(--indigo); color: var(--white); }
+
+/* ===== حاسبة الباقة ===== */
+.calc { background: var(--white); border: 2px solid var(--pink-soft); border-radius: var(--radius); padding: 1.25rem; }
+.calc legend { font-weight: 700; padding: 0 .5rem; }
+.calc label { display: flex; align-items: center; gap: .6rem; margin-bottom: .4rem; font-weight: 400; cursor: pointer; }
+.calc input[type="checkbox"] { width: 1.2rem; height: 1.2rem; accent-color: var(--pink); }
+.calc-total { margin-top: 1rem; font-size: 1.3rem; font-weight: 700; color: var(--pink); }
+
+/* ===== صفحة Contact ===== */
+.contact-grid { display: flex; flex-direction: column; gap: 2rem; }
+.form-row { margin-bottom: 1rem; }
+label { display: block; font-weight: 700; margin-bottom: .3rem; }
+input[type="text"], input[type="email"], textarea { width: 100%; padding: .65rem 1rem; border: 2px solid var(--indigo); border-radius: 14px; font: inherit; background: var(--white); color: var(--indigo); }
+textarea { min-height: 140px; resize: vertical; }
+.error { color: var(--error); font-size: .95rem; min-height: 1.4em; }
+.success { background: var(--indigo); color: var(--white); padding: .8rem 1rem; border-radius: var(--radius); margin-top: 1rem; }
+address { font-style: normal; background: var(--white); padding: 1.25rem; border-radius: var(--radius); border: 2px solid var(--pink-soft); }
+
+/* ===== الفوتر ===== */
+.site-footer { background: var(--indigo); color: var(--offwhite); padding: 1.5rem 0; margin-top: 2rem; }
+.site-footer a { color: var(--pink-soft); }
+
+/* ===== جوال صغير (360px وأقل) ===== */
+@media (max-width: 360px) {
+  .hero h1 { font-size: 1.6rem; }
+  .brand { font-size: 1rem; }
+  th, td { padding: .5rem; font-size: .95rem; }
+}
+
+/* ===== تابلت وأكبر: القائمة تظهر أفقياً ===== */
+@media (min-width: 768px) {
+  .nav-toggle { display: none; }
+  .main-nav { display: block; width: auto; }
+  .main-nav ul { flex-direction: row; padding-top: 0; }
+  .hero-inner { flex-direction: row; justify-content: space-between; }
+  .hero-inner > * { flex: 1; }
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .about-grid, .contact-grid { flex-direction: row; }
+  .about-grid > *, .contact-grid > * { flex: 1; }
+}
+
+/* ===== سطح المكتب (1200px وأكبر) ===== */
+@media (min-width: 1200px) {
+  .container { max-width: 1200px; }
+  .hero { padding: 4rem 0; }
+  .hero h1 { font-size: 3rem; }
+  .section h2 { font-size: 2rem; }
+  body { font-size: 1.15rem; }
+}

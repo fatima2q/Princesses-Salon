@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صالون الأميرات | من نحن</title>
+  <meta name="description" content="تعرفي على صالون الأميرات وخدماته وأسعاره.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="شعار صالون الأميرات: زهرة وردية" width="48" height="48">
+        <span>صالون الأميرات</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">القائمة</button>
+      <nav id="main-nav" class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html" aria-current="page">من نحن</a></li>
+          <li><a href="contact.html">تواصلي معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <h1 id="about-title">من نحن</h1>
+          <p>صالون الأميرات صالون نسائي في الحلة، نهتم بأن تطلعي من عندنا مرتاحة وواثقة بنفسك.</p>
+          <p><strong>رسالتنا:</strong> خدمة نظيفة وأسعار واضحة وموعد محترم.</p>
+          <ul class="facts">
+            <li>مختصات بخبرة عملية</li>
+            <li>أدوات معقمة لكل زبونة</li>
+            <li>مواعيد بدون زحمة</li>
+          </ul>
+        </div>
+        <img src="images/about.svg" alt="مرآة كبيرة وكرسي وردي داخل صالون نسائي" width="600" height="400">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="price-title">
+      <div class="container">
+        <h2 id="price-title">الخدمات والأسعار</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>قائمة الخدمات (بالدينار العراقي)</caption>
+            <thead>
+              <tr><th scope="col">الخدمة</th><th scope="col">المدة</th><th scope="col">السعر</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>قص شعر</td><td>30 دقيقة</td><td>15,000</td></tr>
+              <tr><td>سشوار</td><td>30 دقيقة</td><td>10,000</td></tr>
+              <tr><td>صبغة</td><td>ساعتان</td><td>40,000</td></tr>
+              <tr><td>مكياج مناسبات</td><td>ساعة</td><td>50,000</td></tr>
+              <tr><td>مانيكير وبديكير</td><td>ساعة</td><td>20,000</td></tr>
+              <tr><td>تنظيف بشرة</td><td>ساعة</td><td>30,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="calc-title">
+      <div class="container">
+        <h2 id="calc-title">احسبي سعر باقتك</h2>
+        <p class="section-intro">اختاري الخدمات التي تريدينها ويظهر لك المجموع.</p>
+        <fieldset class="calc" id="calc">
+          <legend>اختاري الخدمات</legend>
+          <label><input type="checkbox" data-price="15000"> قص شعر (15,000)</label>
+          <label><input type="checkbox" data-price="10000"> سشوار (10,000)</label>
+          <label><input type="checkbox" data-price="40000"> صبغة (40,000)</label>
+          <label><input type="checkbox" data-price="50000"> مكياج مناسبات (50,000)</label>
+          <label><input type="checkbox" data-price="20000"> مانيكير وبديكير (20,000)</label>
+          <label><input type="checkbox" data-price="30000"> تنظيف بشرة (30,000)</label>
+          <p class="calc-total" id="calc-total" role="status">المجموع: 0 دينار</p>
+        </fieldset>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>صالون الأميرات | الحلة، بابل | <a href="contact.html">تواصلي معنا</a></p>
+      <p>مشروع نهائي: تصميم صفحات الويب</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

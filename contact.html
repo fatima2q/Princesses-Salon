@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صالون الأميرات | تواصلي معنا</title>
+  <meta name="description" content="احجزي موعدك أو أرسلي لنا رسالة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="شعار صالون الأميرات: زهرة وردية" width="48" height="48">
+        <span>صالون الأميرات</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">القائمة</button>
+      <nav id="main-nav" class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html" aria-current="page">تواصلي معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <h1 id="contact-title">تواصلي معنا</h1>
+          <form id="contact-form" action="#" method="post" novalidate>
+            <div class="form-row">
+              <label for="name">الاسم</label>
+              <input type="text" id="name" name="name" autocomplete="name">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="form-row">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <p class="error" id="email-error"></p>
+            </div>
+            <div class="form-row">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject">
+              <p class="error" id="subject-error"></p>
+            </div>
+            <div class="form-row">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message"></textarea>
+              <p class="error" id="message-error"></p>
+            </div>
+            <button type="submit" class="btn">إرسال</button>
+            <p class="success hidden" id="form-success" role="status">وصلتنا رسالتك، شكراً لك.</p>
+          </form>
+        </div>
+
+        <div>
+          <h2>معلومات الصالون</h2>
+          <address>
+            <p><strong>العنوان:</strong> الحلة، حي الجامعة، قرب مجمع الأطباء</p>
+            <p><strong>الهاتف:</strong> <a href="tel:+9647712345678">0771 234 5678</a></p>
+            <p><strong>الدوام:</strong> يومياً من 10 صباحاً حتى 8 مساءً، ما عدا الجمعة</p>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>صالون الأميرات | الحلة، بابل | <a href="contact.html">تواصلي معنا</a></p>
+      <p>مشروع نهائي: تصميم صفحات الويب</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
